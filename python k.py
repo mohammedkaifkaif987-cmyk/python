@@ -1,3 +1,9 @@
+
+mohammed kaif
+KUB25EEE635
+21/08/2026
+
+
 # numbers = [10, 3, 5, 6, 2, 8, 9, 24, 3, 5, 6, 7, 89]
 
 # even_numbers = []
